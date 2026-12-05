@@ -1,0 +1,334 @@
+athlete_id,year,tournament_name,medal_won
+ATH_001,2022,World Wushu Championships,Gold
+ATH_001,2023,African Wushu Championships,Gold
+ATH_001,2024,World Wushu Championships,Gold
+ATH_001,2025,Arab Wushu Championships,Gold
+ATH_001,2026,World Wushu Championships,Gold
+ATH_002,2023,Egyptian Weightlifting Open,Silver
+ATH_002,2023,Sharqia Governorate Weightlifting Championship,Bronze
+ATH_002,2024,Sharqia Governorate Weightlifting Championship,Finalist
+ATH_002,2025,Egypt Weightlifting Federation Cup,Gold
+ATH_002,2026,Sharqia Governorate Weightlifting Championship,Bronze
+ATH_003,2024,Egyptian Athletics National Championship,Bronze
+ATH_003,2025,Egypt Athletics Federation Cup,Bronze
+ATH_004,2025,Egyptian Boxing Open,Gold
+ATH_004,2025,Port Said Governorate Boxing Championship,Bronze
+ATH_004,2026,Port Said Governorate Boxing Championship,Finalist
+ATH_004,2026,Egyptian Boxing Youth Championship,Silver
+ATH_005,2024,Egyptian Wushu Open,Finalist
+ATH_005,2025,Egyptian Wushu Youth Championship,Bronze
+ATH_005,2026,Egypt Wushu Federation Cup,Silver
+ATH_005,2026,Egyptian Wushu Open,Finalist
+ATH_006,2021,Egyptian Table Tennis Open,Silver
+ATH_006,2022,Ismailia Governorate Table Tennis Championship,Finalist
+ATH_006,2023,Arab Table Tennis Championships,Silver
+ATH_007,2023,Egyptian Wushu National Championship,Silver
+ATH_007,2024,Egypt Wushu Federation Cup,Gold
+ATH_007,2025,African Wushu Championships,Gold
+ATH_007,2026,Egyptian Wushu Open,Bronze
+ATH_008,2021,Assiut Governorate Wushu Championship,Bronze
+ATH_008,2022,Egyptian Wushu National Championship,Silver
+ATH_008,2025,Egyptian Wushu Youth Championship,Gold
+ATH_008,2026,Egyptian Wushu National Championship,Gold
+ATH_009,2022,Pan-Arab Weightlifting Cup,Bronze
+ATH_009,2023,Egyptian Weightlifting Open,Bronze
+ATH_010,2023,Egyptian Wushu Open,Bronze
+ATH_010,2024,Egyptian Wushu Youth Championship,Gold
+ATH_011,2022,Egypt Athletics Federation Cup,Bronze
+ATH_011,2025,Egyptian Athletics Youth Championship,Finalist
+ATH_012,2023,African Weightlifting Championships,Silver
+ATH_012,2024,Egyptian Weightlifting Open,Silver
+ATH_012,2025,World Weightlifting Championships,Bronze
+ATH_012,2026,Egypt Weightlifting Federation Cup,Bronze
+ATH_013,2023,Arab Wushu Championships,Gold
+ATH_013,2024,Pan-Arab Wushu Cup,Gold
+ATH_013,2025,Arab Wushu Championships,Gold
+ATH_013,2026,World Wushu Championships,Gold
+ATH_014,2024,Egyptian Athletics National Championship,Gold
+ATH_014,2025,Pan-Arab Athletics Cup,Bronze
+ATH_015,2025,Egypt Boxing Federation Cup,Finalist
+ATH_015,2025,Assiut Governorate Boxing Championship,Finalist
+ATH_015,2025,Egyptian Boxing Youth Championship,Finalist
+ATH_015,2026,Egyptian Boxing Open,Gold
+ATH_016,2022,Egyptian Athletics Youth Championship,Bronze
+ATH_016,2023,Egyptian Athletics Youth Championship,Bronze
+ATH_016,2025,Egyptian Athletics Open,Bronze
+ATH_016,2026,Egyptian Athletics National Championship,Silver
+ATH_017,2024,Alexandria Governorate Boxing Championship,Finalist
+ATH_017,2025,Egyptian Boxing Youth Championship,Silver
+ATH_018,2025,Egyptian Athletics Youth Championship,Silver
+ATH_018,2025,Egyptian Athletics Open,Finalist
+ATH_018,2025,Sharqia Governorate Athletics Championship,Finalist
+ATH_018,2026,Sharqia Governorate Athletics Championship,Finalist
+ATH_018,2026,Egyptian Athletics Open,Gold
+ATH_019,2022,African Table Tennis Championships,Gold
+ATH_019,2025,Egyptian Table Tennis National Championship,Bronze
+ATH_019,2026,Egyptian Table Tennis Open,Bronze
+ATH_020,2021,Egyptian Athletics Youth Championship,Gold
+ATH_020,2024,Egyptian Athletics Youth Championship,Bronze
+ATH_020,2025,Egyptian Athletics Youth Championship,Finalist
+ATH_020,2026,Egyptian Athletics National Championship,Finalist
+ATH_021,2024,Egypt Table Tennis Federation Cup,Finalist
+ATH_021,2024,Egyptian Table Tennis Youth Championship,Gold
+ATH_021,2025,Arab Table Tennis Championships,Bronze
+ATH_021,2025,African Table Tennis Championships,Silver
+ATH_021,2026,Egyptian Table Tennis National Championship,Bronze
+ATH_022,2021,Egyptian Athletics Youth Championship,Silver
+ATH_022,2026,Egyptian Athletics Open,Gold
+ATH_023,2023,Egypt Weightlifting Federation Cup,Bronze
+ATH_023,2024,African Weightlifting Championships,Finalist
+ATH_023,2025,African Weightlifting Championships,Gold
+ATH_023,2026,Pan-Arab Weightlifting Cup,Silver
+ATH_024,2021,Egyptian Table Tennis National Championship,Gold
+ATH_024,2023,African Table Tennis Championships,Finalist
+ATH_024,2024,Egyptian Table Tennis Open,Finalist
+ATH_024,2026,Arab Table Tennis Championships,Gold
+ATH_025,2022,Arab Table Tennis Championships,Bronze
+ATH_025,2025,Egypt Table Tennis Federation Cup,Bronze
+ATH_026,2024,Pan-Arab Weightlifting Cup,Gold
+ATH_026,2024,Egypt Weightlifting Federation Cup,Gold
+ATH_026,2025,Ismailia Governorate Weightlifting Championship,Silver
+ATH_026,2026,Egyptian Weightlifting Open,Silver
+ATH_027,2024,Egyptian Athletics Youth Championship,Finalist
+ATH_027,2025,Assiut Governorate Athletics Championship,Bronze
+ATH_027,2026,Egypt Athletics Federation Cup,Silver
+ATH_027,2026,Egyptian Athletics Youth Championship,Gold
+ATH_028,2023,Pan-Arab Boxing Cup,Gold
+ATH_028,2025,Egypt Boxing Federation Cup,Bronze
+ATH_029,2022,Egypt Wushu Federation Cup,Bronze
+ATH_029,2026,Egyptian Wushu Youth Championship,Bronze
+ATH_030,2025,Alexandria Governorate Table Tennis Championship,Bronze
+ATH_030,2026,Egyptian Table Tennis Youth Championship,Gold
+ATH_031,2023,Egyptian Weightlifting Youth Championship,Finalist
+ATH_031,2024,Egyptian Weightlifting Youth Championship,Bronze
+ATH_031,2026,Ismailia Governorate Weightlifting Championship,Bronze
+ATH_032,2022,Egyptian Athletics Youth Championship,Silver
+ATH_032,2023,Egyptian Athletics Youth Championship,Bronze
+ATH_032,2024,Sharqia Governorate Athletics Championship,Silver
+ATH_032,2025,Egyptian Athletics Open,Bronze
+ATH_032,2026,Sharqia Governorate Athletics Championship,Bronze
+ATH_033,2023,Arab Table Tennis Championships,Finalist
+ATH_033,2024,Egypt Table Tennis Federation Cup,Silver
+ATH_033,2026,Egyptian Table Tennis Open,Finalist
+ATH_034,2024,Egyptian Table Tennis Open,Silver
+ATH_034,2025,Egyptian Table Tennis Youth Championship,Finalist
+ATH_034,2026,Egyptian Table Tennis Youth Championship,Finalist
+ATH_035,2022,Egypt Table Tennis Federation Cup,Silver
+ATH_035,2023,African Table Tennis Championships,Bronze
+ATH_035,2024,Egyptian Table Tennis Open,Bronze
+ATH_036,2021,Arab Boxing Championships,Finalist
+ATH_036,2022,Egypt Boxing Federation Cup,Bronze
+ATH_036,2024,Egypt Boxing Federation Cup,Gold
+ATH_037,2022,Egyptian Athletics Youth Championship,Bronze
+ATH_037,2024,Egyptian Athletics Open,Silver
+ATH_037,2025,Egyptian Athletics Youth Championship,Bronze
+ATH_037,2026,Pan-Arab Athletics Cup,Bronze
+ATH_038,2024,Egyptian Weightlifting Open,Finalist
+ATH_038,2026,Gharbia Governorate Weightlifting Championship,Bronze
+ATH_039,2024,Arab Wushu Championships,Silver
+ATH_039,2025,Assiut Governorate Wushu Championship,Bronze
+ATH_039,2026,Assiut Governorate Wushu Championship,Bronze
+ATH_040,2024,Pan-Arab Table Tennis Cup,Bronze
+ATH_040,2026,Egyptian Table Tennis National Championship,Silver
+ATH_041,2023,Egyptian Wushu Open,Silver
+ATH_041,2024,Egyptian Wushu Youth Championship,Finalist
+ATH_041,2025,Egyptian Wushu Youth Championship,Bronze
+ATH_041,2026,Egyptian Wushu Youth Championship,Silver
+ATH_042,2025,Egyptian Table Tennis National Championship,Gold
+ATH_042,2025,Dakahlia Governorate Table Tennis Championship,Finalist
+ATH_042,2026,Dakahlia Governorate Table Tennis Championship,Bronze
+ATH_043,2023,African Table Tennis Championships,Finalist
+ATH_043,2024,Egyptian Table Tennis National Championship,Finalist
+ATH_043,2025,Port Said Governorate Table Tennis Championship,Finalist
+ATH_043,2026,Egypt Table Tennis Federation Cup,Bronze
+ATH_044,2022,Egypt Wushu Federation Cup,Finalist
+ATH_044,2024,African Wushu Championships,Bronze
+ATH_044,2025,Pan-Arab Wushu Cup,Gold
+ATH_045,2022,Egypt Athletics Federation Cup,Bronze
+ATH_045,2023,Egyptian Athletics Open,Silver
+ATH_045,2024,Egyptian Athletics National Championship,Silver
+ATH_045,2025,Pan-Arab Athletics Cup,Gold
+ATH_046,2023,Pan-Arab Athletics Cup,Gold
+ATH_046,2026,Gharbia Governorate Athletics Championship,Gold
+ATH_047,2021,Egyptian Weightlifting Open,Silver
+ATH_047,2022,Egyptian Weightlifting Open,Silver
+ATH_047,2023,Egyptian Weightlifting Open,Silver
+ATH_048,2024,Egyptian Wushu Youth Championship,Silver
+ATH_048,2025,Egyptian Wushu Youth Championship,Bronze
+ATH_049,2021,Egypt Table Tennis Federation Cup,Finalist
+ATH_049,2023,Egypt Table Tennis Federation Cup,Silver
+ATH_049,2024,Egyptian Table Tennis Open,Finalist
+ATH_049,2025,Egyptian Table Tennis National Championship,Silver
+ATH_050,2022,Ismailia Governorate Weightlifting Championship,Bronze
+ATH_050,2023,Egypt Weightlifting Federation Cup,Silver
+ATH_051,2021,Arab Table Tennis Championships,Bronze
+ATH_051,2024,World Table Tennis Championships,Silver
+ATH_051,2025,World Table Tennis Championships,Silver
+ATH_052,2022,African Wushu Championships,Silver
+ATH_052,2024,Arab Wushu Championships,Silver
+ATH_052,2025,African Wushu Championships,Silver
+ATH_053,2021,Egyptian Wushu Open,Finalist
+ATH_053,2022,Egyptian Wushu Open,Bronze
+ATH_053,2025,Assiut Governorate Wushu Championship,Finalist
+ATH_054,2022,Egypt Table Tennis Federation Cup,Bronze
+ATH_054,2023,Egyptian Table Tennis Open,Silver
+ATH_054,2024,Egyptian Table Tennis Open,Finalist
+ATH_055,2021,World Athletics Championships,Finalist
+ATH_055,2022,World Athletics Championships,Bronze
+ATH_055,2026,Egyptian Athletics National Championship,Bronze
+ATH_056,2025,Egyptian Athletics Open,Bronze
+ATH_056,2026,Egyptian Athletics Youth Championship,Bronze
+ATH_056,2026,Minya Governorate Athletics Championship,Bronze
+ATH_057,2021,Arab Wushu Championships,Bronze
+ATH_057,2024,World Wushu Championships,Bronze
+ATH_058,2025,Egyptian Athletics Open,Finalist
+ATH_058,2025,Sharqia Governorate Athletics Championship,Finalist
+ATH_058,2025,Egyptian Athletics Youth Championship,Finalist
+ATH_058,2026,Egyptian Athletics Youth Championship,Finalist
+ATH_058,2026,Sharqia Governorate Athletics Championship,Bronze
+ATH_059,2021,Egyptian Wushu Youth Championship,Gold
+ATH_059,2023,African Wushu Championships,Silver
+ATH_059,2024,Egyptian Wushu Youth Championship,Gold
+ATH_060,2022,Egypt Wushu Federation Cup,Gold
+ATH_060,2023,Egyptian Wushu Open,Silver
+ATH_060,2024,Egyptian Wushu Youth Championship,Finalist
+ATH_060,2025,Egypt Wushu Federation Cup,Bronze
+ATH_060,2026,Egyptian Wushu National Championship,Gold
+ATH_061,2021,Pan-Arab Wushu Cup,Bronze
+ATH_061,2022,Egyptian Wushu Open,Gold
+ATH_062,2021,Egyptian Wushu National Championship,Silver
+ATH_062,2022,African Wushu Championships,Gold
+ATH_062,2024,Egypt Wushu Federation Cup,Gold
+ATH_063,2022,Dakahlia Governorate Table Tennis Championship,Finalist
+ATH_063,2023,Egyptian Table Tennis Youth Championship,Finalist
+ATH_063,2026,Egyptian Table Tennis National Championship,Finalist
+ATH_064,2024,World Athletics Championships,Finalist
+ATH_064,2025,Egyptian Athletics National Championship,Silver
+ATH_065,2024,Cairo Governorate Boxing Championship,Silver
+ATH_065,2025,Egyptian Boxing National Championship,Bronze
+ATH_065,2026,Egyptian Boxing Open,Silver
+ATH_066,2021,Pan-Arab Wushu Cup,Silver
+ATH_066,2023,World Wushu Championships,Bronze
+ATH_066,2026,World Wushu Championships,Silver
+ATH_067,2021,Egyptian Weightlifting National Championship,Bronze
+ATH_067,2022,Arab Weightlifting Championships,Finalist
+ATH_067,2024,Egyptian Weightlifting Youth Championship,Silver
+ATH_068,2023,African Table Tennis Championships,Gold
+ATH_068,2025,Egyptian Table Tennis Youth Championship,Silver
+ATH_069,2021,Egyptian Boxing Open,Finalist
+ATH_069,2023,Egypt Boxing Federation Cup,Gold
+ATH_069,2024,Egyptian Boxing Open,Gold
+ATH_070,2021,Egyptian Wushu National Championship,Finalist
+ATH_070,2023,Egypt Wushu Federation Cup,Gold
+ATH_071,2022,Egyptian Wushu National Championship,Gold
+ATH_071,2023,Egyptian Wushu Youth Championship,Gold
+ATH_071,2024,Egyptian Wushu National Championship,Silver
+ATH_071,2025,Egyptian Wushu Open,Gold
+ATH_072,2021,Egypt Boxing Federation Cup,Bronze
+ATH_072,2022,Pan-Arab Boxing Cup,Silver
+ATH_072,2026,Egyptian Boxing Open,Bronze
+ATH_073,2021,African Athletics Championships,Silver
+ATH_073,2023,Egyptian Athletics Open,Gold
+ATH_074,2022,Port Said Governorate Boxing Championship,Bronze
+ATH_074,2023,Egyptian Boxing Youth Championship,Silver
+ATH_074,2024,Egyptian Boxing Open,Bronze
+ATH_074,2026,Port Said Governorate Boxing Championship,Gold
+ATH_075,2021,Egyptian Athletics National Championship,Gold
+ATH_075,2022,African Athletics Championships,Bronze
+ATH_075,2023,Pan-Arab Athletics Cup,Bronze
+ATH_075,2025,Egyptian Athletics National Championship,Silver
+ATH_075,2026,Arab Athletics Championships,Bronze
+ATH_076,2021,Egyptian Boxing National Championship,Gold
+ATH_076,2023,African Boxing Championships,Finalist
+ATH_076,2025,Egyptian Boxing Youth Championship,Finalist
+ATH_076,2026,Arab Boxing Championships,Silver
+ATH_077,2021,Egyptian Wushu Open,Finalist
+ATH_077,2022,African Wushu Championships,Silver
+ATH_077,2024,Egypt Wushu Federation Cup,Finalist
+ATH_077,2025,Pan-Arab Wushu Cup,Finalist
+ATH_078,2021,Egyptian Weightlifting Youth Championship,Finalist
+ATH_078,2022,Egyptian Weightlifting National Championship,Finalist
+ATH_078,2025,Egyptian Weightlifting Youth Championship,Finalist
+ATH_078,2026,Egyptian Weightlifting National Championship,Gold
+ATH_079,2024,African Weightlifting Championships,Finalist
+ATH_079,2025,Ismailia Governorate Weightlifting Championship,Finalist
+ATH_079,2026,Egyptian Weightlifting Youth Championship,Bronze
+ATH_080,2024,Egyptian Weightlifting Youth Championship,Gold
+ATH_080,2025,Egyptian Weightlifting Youth Championship,Finalist
+ATH_080,2025,Egypt Weightlifting Federation Cup,Finalist
+ATH_080,2026,Egypt Weightlifting Federation Cup,Bronze
+ATH_080,2026,Sharqia Governorate Weightlifting Championship,Gold
+ATH_081,2024,Egyptian Athletics Youth Championship,Bronze
+ATH_081,2025,Egyptian Athletics Youth Championship,Finalist
+ATH_081,2026,Egyptian Athletics Youth Championship,Bronze
+ATH_082,2021,Egyptian Table Tennis Open,Silver
+ATH_082,2026,World Table Tennis Championships,Gold
+ATH_083,2021,Arab Table Tennis Championships,Bronze
+ATH_083,2022,Egypt Table Tennis Federation Cup,Finalist
+ATH_083,2023,Egyptian Table Tennis Youth Championship,Finalist
+ATH_083,2024,Ismailia Governorate Table Tennis Championship,Gold
+ATH_083,2026,Ismailia Governorate Table Tennis Championship,Gold
+ATH_084,2021,Egypt Boxing Federation Cup,Silver
+ATH_084,2022,World Boxing Championships,Silver
+ATH_084,2025,African Boxing Championships,Gold
+ATH_085,2024,Egyptian Boxing National Championship,Finalist
+ATH_085,2025,Egypt Boxing Federation Cup,Gold
+ATH_085,2026,Egyptian Boxing National Championship,Gold
+ATH_086,2021,Egyptian Wushu Youth Championship,Silver
+ATH_086,2022,Dakahlia Governorate Wushu Championship,Silver
+ATH_086,2024,Dakahlia Governorate Wushu Championship,Gold
+ATH_086,2025,Egyptian Wushu National Championship,Bronze
+ATH_086,2026,Egyptian Wushu Youth Championship,Gold
+ATH_087,2022,Egyptian Athletics Open,Finalist
+ATH_087,2023,Egyptian Athletics Open,Finalist
+ATH_087,2024,Egyptian Athletics National Championship,Finalist
+ATH_088,2023,Arab Weightlifting Championships,Finalist
+ATH_088,2024,Egypt Weightlifting Federation Cup,Silver
+ATH_088,2025,Minya Governorate Weightlifting Championship,Gold
+ATH_088,2026,Arab Weightlifting Championships,Gold
+ATH_089,2021,World Wushu Championships,Gold
+ATH_089,2023,Pan-Arab Wushu Cup,Bronze
+ATH_089,2024,World Wushu Championships,Bronze
+ATH_089,2025,World Wushu Championships,Gold
+ATH_089,2026,World Wushu Championships,Gold
+ATH_090,2023,Egyptian Weightlifting Youth Championship,Finalist
+ATH_090,2024,Egyptian Weightlifting Open,Finalist
+ATH_090,2025,Arab Weightlifting Championships,Bronze
+ATH_090,2026,Egyptian Weightlifting National Championship,Gold
+ATH_091,2025,Assiut Governorate Boxing Championship,Bronze
+ATH_091,2025,Egyptian Boxing National Championship,Bronze
+ATH_091,2025,Egyptian Boxing Youth Championship,Gold
+ATH_091,2026,Assiut Governorate Boxing Championship,Finalist
+ATH_092,2021,World Wushu Championships,Bronze
+ATH_092,2022,Arab Wushu Championships,Gold
+ATH_092,2023,Egypt Wushu Federation Cup,Bronze
+ATH_092,2025,World Wushu Championships,Gold
+ATH_093,2021,Egyptian Wushu National Championship,Silver
+ATH_093,2023,Arab Wushu Championships,Gold
+ATH_093,2025,Pan-Arab Wushu Cup,Finalist
+ATH_093,2026,Egyptian Wushu Open,Gold
+ATH_094,2025,African Table Tennis Championships,Finalist
+ATH_094,2026,Egyptian Table Tennis Youth Championship,Silver
+ATH_094,2026,Egyptian Table Tennis National Championship,Silver
+ATH_094,2026,Port Said Governorate Table Tennis Championship,Finalist
+ATH_095,2024,Ismailia Governorate Table Tennis Championship,Silver
+ATH_095,2025,Egyptian Table Tennis Youth Championship,Finalist
+ATH_095,2026,Egyptian Table Tennis National Championship,Silver
+ATH_096,2025,Egypt Table Tennis Federation Cup,Finalist
+ATH_096,2026,Egyptian Table Tennis Youth Championship,Gold
+ATH_096,2026,Alexandria Governorate Table Tennis Championship,Gold
+ATH_096,2026,Egyptian Table Tennis National Championship,Bronze
+ATH_097,2024,Egyptian Boxing Youth Championship,Finalist
+ATH_097,2025,Cairo Governorate Boxing Championship,Bronze
+ATH_097,2026,Cairo Governorate Boxing Championship,Gold
+ATH_098,2024,Egyptian Wushu Open,Finalist
+ATH_098,2025,Egyptian Wushu Youth Championship,Silver
+ATH_098,2026,Egyptian Wushu Youth Championship,Bronze
+ATH_099,2022,Egypt Wushu Federation Cup,Gold
+ATH_099,2023,Pan-Arab Wushu Cup,Bronze
+ATH_099,2025,Egyptian Wushu National Championship,Gold
+ATH_100,2021,Egypt Weightlifting Federation Cup,Bronze
+ATH_100,2022,Arab Weightlifting Championships,Gold
+ATH_100,2023,Egyptian Weightlifting National Championship,Silver
+ATH_100,2024,Egyptian Weightlifting National Championship,Silver
+ATH_100,2026,Egypt Weightlifting Federation Cup,Gold

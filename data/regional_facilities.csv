@@ -1,0 +1,51 @@
+governorate,region,latitude,longitude,sport,facilities_count,facility_quality_score,facility_status
+Cairo,Greater Cairo,30.0444,31.2357,Wushu Kung Fu,10,4.9,Adequate
+Cairo,Greater Cairo,30.0444,31.2357,Table Tennis,8,4.3,Adequate
+Cairo,Greater Cairo,30.0444,31.2357,Athletics,12,4.6,Adequate
+Cairo,Greater Cairo,30.0444,31.2357,Weightlifting,12,4.1,Adequate
+Cairo,Greater Cairo,30.0444,31.2357,Boxing,8,4.1,Adequate
+Giza,Greater Cairo,30.0131,31.2089,Wushu Kung Fu,4,4.0,Adequate
+Giza,Greater Cairo,30.0131,31.2089,Table Tennis,5,4.9,Adequate
+Giza,Greater Cairo,30.0131,31.2089,Athletics,8,4.6,Adequate
+Giza,Greater Cairo,30.0131,31.2089,Weightlifting,4,4.3,Adequate
+Giza,Greater Cairo,30.0131,31.2089,Boxing,8,4.9,Adequate
+Alexandria,Alexandria,31.2001,29.9187,Wushu Kung Fu,7,4.5,Adequate
+Alexandria,Alexandria,31.2001,29.9187,Table Tennis,11,3.7,Adequate
+Alexandria,Alexandria,31.2001,29.9187,Athletics,10,3.6,Adequate
+Alexandria,Alexandria,31.2001,29.9187,Weightlifting,7,3.4,Adequate
+Alexandria,Alexandria,31.2001,29.9187,Boxing,5,3.7,Adequate
+Dakahlia,Delta,31.0409,31.3785,Wushu Kung Fu,0,0.0,None
+Dakahlia,Delta,31.0409,31.3785,Table Tennis,1,2.1,Limited
+Dakahlia,Delta,31.0409,31.3785,Athletics,1,2.4,Limited
+Dakahlia,Delta,31.0409,31.3785,Weightlifting,1,2.9,Limited
+Dakahlia,Delta,31.0409,31.3785,Boxing,2,3.1,Limited
+Gharbia,Delta,30.7865,31.0004,Wushu Kung Fu,2,1.3,Limited
+Gharbia,Delta,30.7865,31.0004,Table Tennis,0,0.0,None
+Gharbia,Delta,30.7865,31.0004,Athletics,1,3.0,Limited
+Gharbia,Delta,30.7865,31.0004,Weightlifting,1,2.0,Limited
+Gharbia,Delta,30.7865,31.0004,Boxing,2,2.2,Limited
+Sharqia,Delta,30.5877,31.502,Wushu Kung Fu,1,2.4,Limited
+Sharqia,Delta,30.5877,31.502,Table Tennis,1,3.1,Limited
+Sharqia,Delta,30.5877,31.502,Athletics,1,2.3,Limited
+Sharqia,Delta,30.5877,31.502,Weightlifting,0,0.0,None
+Sharqia,Delta,30.5877,31.502,Boxing,1,1.7,Limited
+Ismailia,Canal,30.5965,32.2715,Wushu Kung Fu,4,3.7,Adequate
+Ismailia,Canal,30.5965,32.2715,Table Tennis,3,3.6,Adequate
+Ismailia,Canal,30.5965,32.2715,Athletics,1,1.8,Limited
+Ismailia,Canal,30.5965,32.2715,Weightlifting,4,3.4,Adequate
+Ismailia,Canal,30.5965,32.2715,Boxing,4,3.0,Adequate
+Port Said,Canal,31.2653,32.3019,Wushu Kung Fu,5,3.9,Adequate
+Port Said,Canal,31.2653,32.3019,Table Tennis,5,3.7,Adequate
+Port Said,Canal,31.2653,32.3019,Athletics,0,0.0,None
+Port Said,Canal,31.2653,32.3019,Weightlifting,4,3.9,Adequate
+Port Said,Canal,31.2653,32.3019,Boxing,2,3.1,Limited
+Assiut,Upper Egypt,27.1809,31.1837,Wushu Kung Fu,1,1.8,Limited
+Assiut,Upper Egypt,27.1809,31.1837,Table Tennis,1,1.6,Limited
+Assiut,Upper Egypt,27.1809,31.1837,Athletics,1,2.9,Limited
+Assiut,Upper Egypt,27.1809,31.1837,Weightlifting,1,1.5,Limited
+Assiut,Upper Egypt,27.1809,31.1837,Boxing,1,2.5,Limited
+Minya,Upper Egypt,28.1099,30.7503,Wushu Kung Fu,0,0.0,None
+Minya,Upper Egypt,28.1099,30.7503,Table Tennis,1,2.6,Limited
+Minya,Upper Egypt,28.1099,30.7503,Athletics,0,0.0,None
+Minya,Upper Egypt,28.1099,30.7503,Weightlifting,1,2.2,Limited
+Minya,Upper Egypt,28.1099,30.7503,Boxing,1,1.5,Limited
