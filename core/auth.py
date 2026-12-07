@@ -248,7 +248,7 @@ def register_user(full_name, email, password, role, phone_number="", age="", spo
         row = {
             "athlete_id": user_obj.athlete_id,
             "full_name": user_obj.full_name,
-            "age": user_obj.age,
+            "age": str(user_obj.age).strip() or "18",
             "sport": user_obj.sport,
             "gender": user_obj.gender,
             "governorate": user_obj.governorate,
@@ -259,7 +259,8 @@ def register_user(full_name, email, password, role, phone_number="", age="", spo
                 if col not in ath_df.columns:
                     ath_df[col] = ""
             for col in ath_df.columns:
-                row.setdefault(col, "")
+                if col not in row:
+                    row[col] = "0" if "funding" in col or "goal" in col or "raised" in col else "Unknown"
             ath_df = pd.concat([ath_df, pd.DataFrame([row])[ath_df.columns]], ignore_index=True)
         else:
             ath_df = pd.DataFrame([row])

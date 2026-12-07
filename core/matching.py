@@ -2,9 +2,14 @@ import pandas as pd
 from core.config import WEIGHTS,STRONG_MIN,POTENTIAL_MIN
 competition_levels={'International':1.0,'National':.6,'Local':.25}
 medals_limit=10
+def _to_float(val, default=0.0):
+    num = pd.to_numeric(val, errors="coerce")
+    return float(default) if pd.isna(num) else float(num)
 
 
 def budget_matching(gap_amount,max_budget):
+    gap = _to_float(gap_amount, 0.0)
+    budget = _to_float(max_budget, 0.0)
     if max_budget <= 0 :
         return 0.0
     elif gap_amount <= max_budget :
@@ -16,11 +21,20 @@ def budget_matching(gap_amount,max_budget):
             return 0.0
 
 
-def achievement_matching(row):
-    level_score=competition_levels.get(row.competition_level,0.0)
-    medal_score=min((row.total_medals/medals_limit),1.0)
-    return (.6*level_score+.4*medal_score)
+def achievement_matching(row, medals_limit=10):
+    if isinstance(row, dict):
+        raw_medals = row.get("total_medals", 0)
+    elif hasattr(row, "get") and not hasattr(row, "_fields"):
+        raw_medals = row.get("total_medals", 0)
+    else:
+        raw_medals = getattr(row, "total_medals", 0)
 
+    medals = _to_float(raw_medals, 0.0)
+    limit = _to_float(medals_limit, 10.0)
+    if limit <= 0:
+        limit = 1.0
+
+    return min(max(medals, 0.0) / limit, 1.0)
 
 def explain(row):
     reasons=[]
