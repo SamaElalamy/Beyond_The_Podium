@@ -155,7 +155,7 @@ class AthleteUser(User):
         self.gender = str(gender).strip()
 
     def allowed_pages(self):
-        return ["home", "athlete_profile", "my_sponsorships", "fan_arena"]
+        return ["home", "athlete_profile", "my_sponsorships"]
 
 
 class SponsorUser(User):
@@ -163,7 +163,7 @@ class SponsorUser(User):
         super().__init__(user_id, full_name, email, password, "sponsor", phone_number, governorate)
 
     def allowed_pages(self):
-        return ["home", "sponsor_matcher", "athlete_discovery", "underserved_heatmap", "fan_arena"]
+        return ["home", "sponsor_matcher", "athlete_discovery", "underserved_heatmap"]
 
 
 class AdminUser(User):
