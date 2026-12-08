@@ -5,7 +5,6 @@ from core.config import DATA_DIR
 
 @st.cache_data
 def load_all():
-    """Load and validate the 3 relational CSV datasets."""
     read_opts = {"keep_default_na": False, "na_values": [""]}
 
     ath = pd.read_csv(DATA_DIR / "athletes.csv", **read_opts)

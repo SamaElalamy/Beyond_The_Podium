@@ -1,0 +1,4 @@
+post_id,author_user_id,author_name,author_role,sport,governorate,content,created_at
+PST_001,USR_125,seif magdy,athlete,Athletics,Alexandria,my name is seif,2026-12-08 06:00
+PST_002,USR_122,marwan elshafeey,athlete,Boxing,Alexandria,hello seif magdy,2026-12-08 22:12
+PST_003,USR_132,Sport makers,sponsor,,Cairo,i am a company,2026-12-08 22:16
