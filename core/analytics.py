@@ -1,17 +1,5 @@
 import pandas as pd
 
-def compute_visibility_level(
-    has_active_sponsor: bool,
-    media_mentions: int,
-    social_followers: int,
-) -> str:
-    if has_active_sponsor or media_mentions >= 4 or social_followers >= 10000:
-        return "High"
-    if media_mentions >= 1 or social_followers >= 1500:
-        return "Medium"
-    return "Low"
-
-
 def build_gap_table(ath:pd.DataFrame,fac:pd.DataFrame)->pd.DataFrame:
     counts=(ath.groupby(["governorate","sport"]).size().reset_index(name="athlete_count"))
 
@@ -80,3 +68,17 @@ def apply_athlete_filters(ath:pd.DataFrame,filters)->pd.DataFrame:
         filtered=filtered[filtered["full_name"].str.contains(query,case=False,na=False)]
 
     return filtered.reset_index(drop=True)
+def compute_visibility_level(
+    has_active_sponsor: bool,
+    media_mentions: int,
+    social_followers: int,
+) -> str:
+    sponsor_flag = bool(has_active_sponsor)
+    mentions = max(0, int(media_mentions or 0))
+    followers = max(0, int(social_followers or 0))
+
+    if sponsor_flag or mentions >= 4 or followers >= 10000:
+        return "High"
+    if mentions >= 1 or followers >= 1500:
+        return "Medium"
+    return "Low"
