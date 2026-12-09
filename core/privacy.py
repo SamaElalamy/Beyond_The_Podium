@@ -24,11 +24,18 @@ def roll_up_to_region(gap_df):
 
 
 def prepare_anonymized_export(df):
-    whitelist_cols=["governorate","region","sport","display_count","facilities_count",
-        "facility_quality_score","facility_status","underserved_gap_score"]
+    whitelist_cols = [
+        "governorate", "region", "sport", "display_count",
+        "facilities_count", "facility_quality_score",
+        "facility_status", "underserved_gap_score","suppressed"
+    ]
 
-    available_cols=[col for col in whitelist_cols if col in df.columns]
-    DaaS=df[available_cols].copy()
-    DaaS=DaaS.rename(columns={"display_count":"athlete_count_anonymized"})
+    available_cols = [col for col in whitelist_cols if col in df.columns]
+    DaaS = df[available_cols].copy()
+
+    if "suppressed" in df.columns and "underserved_gap_score" in DaaS.columns:
+        DaaS["underserved_gap_score"] = DaaS["underserved_gap_score"].astype(object)
+        DaaS.loc[df["suppressed"], "underserved_gap_score"] = "Suppressed"
+
+    DaaS = DaaS.rename(columns={"display_count": "athlete_count_anonymized"})
     return DaaS
-
