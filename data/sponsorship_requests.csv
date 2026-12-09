@@ -1,0 +1,6 @@
+request_id,sponsor_id,sponsor_name,athlete_id,athlete_name,base_amount_egp,fee_included,total_amount_egp,status,created_at
+REQ_001,USR_102,Sports Makers,ATH_101,judy ali,13000.00,True,14040.00,pending,2026-12-09 06:02:17
+REQ_002,USR_102,Sports Makers,ATH_102,Ali Mohamed,1000.00,True,1080.00,accepted,2026-12-09 06:03:31
+REQ_003,USR_102,Sports Makers,ATH_103,Sama Magdy,3000.00,True,3240.00,accepted,2026-12-09 06:40:34
+REQ_004,USR_106,SPM,ATH_103,Sama Magdy,3000.00,True,3240.00,accepted,2026-12-09 07:20:48
+REQ_005,USR_106,SPM,ATH_102,Ali Mohamed,1000.00,True,1080.00,accepted,2026-12-09 07:32:34
