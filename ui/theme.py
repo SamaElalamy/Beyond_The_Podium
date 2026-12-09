@@ -7,7 +7,7 @@ def _register_altair_theme():
     def btp_theme():
         return {
             "config": {
-                "background": "transparent",  # عشان تندمج مع خلفية #FFF9F2
+                "background": "transparent",
                 "title": {"color": PALETTE["navy"], "fontSize": 15, "fontWeight": "bold"},
                 "axis": {
                     "labelColor": PALETTE["navy"],
@@ -47,7 +47,6 @@ def apply_theme(page_title="Beyond the Podium"):
     st.markdown(
         f"""
         <style>
-            /* إبراز كروت اللاعبين باللون الأبيض فوق الخلفية الكريمي */
             [data-testid="stVerticalBlockBorderWrapper"] {{
                 background-color: #FFFFFF;
                 border-radius: 10px;

@@ -243,7 +243,7 @@ def render_athlete_public_profile(ath_df: pd.DataFrame, athlete_id: str = "", au
     with st.container(border=True):
         top_col, btn_col = st.columns([4, 1])
         with top_col:
-            st.markdown(f"## 🏃 {resolved_name}")
+            st.markdown(f"## {resolved_name}")
             sport_txt = clean_text_field(athlete.get("sport", "")) or "N/A"
             disc_txt = clean_text_field(athlete.get("discipline", ""))
             gov_txt = clean_text_field(athlete.get("governorate", "")) or "Egypt"
@@ -252,7 +252,7 @@ def render_athlete_public_profile(ath_df: pd.DataFrame, athlete_id: str = "", au
             vis_level = clean_text_field(athlete.get("visibility_level", "")) or "Low"
 
             subtitle = f"**{sport_txt}**" + (f" ({disc_txt})" if disc_txt else "")
-            st.markdown(f"{subtitle} · 📍 {gov_txt} · 🏆 {level_txt}")
+            st.markdown(f"{subtitle} · {gov_txt} · {level_txt}")
             st.caption(f"Verification: `{ver_status}` · Visibility: `{vis_level}`")
 
         with btn_col:
@@ -290,7 +290,7 @@ def render_athlete_public_profile(ath_df: pd.DataFrame, athlete_id: str = "", au
             st.info(story_txt)
 
         st.divider()
-        st.markdown(f"### 📝 {resolved_name}'s Posts")
+        st.markdown(f"### {resolved_name}'s Posts")
 
         athlete_posts = pd.DataFrame()
         if os.path.exists("data/users.csv") and resolved_aid:
@@ -313,33 +313,26 @@ def render_athlete_public_profile(ath_df: pd.DataFrame, athlete_id: str = "", au
         if athlete_posts.empty:
             st.info("This athlete hasn't published any posts yet.")
         else:
-            for _, p in athlete_posts.iterrows():
+            for idx, p in enumerate(athlete_posts.to_dict("records")):
                 with st.container(border=True):
                     st.caption(p.get("created_at", ""))
                     st.write(p.get("content", ""))
+
                     p_id = str(p.get("post_id", f"{resolved_name}_{p.get('created_at', '')}")).strip()
-                    if athlete_posts.empty:
-                        st.info("This athlete hasn't published any posts yet.")
-                    else:
-                        for idx, p in athlete_posts.iterrows():
-                            with st.container(border=True):
-                                st.caption(p.get("created_at", ""))
-                                st.write(p.get("content", ""))
+                    cheers_count = get_post_cheers(p_id)
 
-                                p_id = str(p.get("post_id", f"{resolved_name}_{p.get('created_at', '')}")).strip()
-                                cheers_count = get_post_cheers(p_id)
+                    btn_col, count_col = st.columns([1.2, 4])
+                    with btn_col:
+                        if st.button("👏 Cheer", key=f"cheer_ath_prof_{resolved_aid}_{idx}_{p_id}"):
+                            if current_user_id:
+                                ok, _ = add_post_cheer(p_id, current_user_id)
+                                if ok:
+                                    st.rerun()
+                            else:
+                                st.warning("Please log in to cheer.")
+                    with count_col:
+                        st.caption(f"Cheers: {cheers_count}")
 
-                                btn_col, count_col = st.columns([1.2, 4])
-                                with btn_col:
-                                    if st.button("👏 Cheer", key=f"cheer_ath_prof_{resolved_aid}_{idx}_{p_id}"):
-                                        if current_user_id:
-                                            ok, _ = add_post_cheer(p_id, current_user_id)
-                                            if ok:
-                                                st.rerun()
-                                        else:
-                                            st.warning("Please log in to cheer.")
-                                with count_col:
-                                    st.caption(f"Cheers: {cheers_count}")
 def render_sponsor_public_profile(sponsor_id: str = "", author_name: str = "",current_user_id: str = ""):
 
     sid = str(sponsor_id or "").strip()
@@ -368,8 +361,8 @@ def render_sponsor_public_profile(sponsor_id: str = "", author_name: str = "",cu
     resolved_email = clean_text_field(sponsor_info.get("email", "")) or "N/A"
 
     with st.container(border=True):
-        st.markdown(f"## 🏢 {resolved_name}")
-        st.markdown(f"**Sponsor / Organization** · 📍 {resolved_gov}")
+        st.markdown(f"## {resolved_name}")
+        st.markdown(f"**Sponsor / Organization** · {resolved_gov}")
         st.divider()
 
         c1, c2, c3 = st.columns(3)
@@ -379,7 +372,7 @@ def render_sponsor_public_profile(sponsor_id: str = "", author_name: str = "",cu
 
 
         st.divider()
-        st.markdown(f"### 📝 {resolved_name}'s Posts")
+        st.markdown(f"### {resolved_name}'s Posts")
 
         sponsor_posts = pd.DataFrame()
         if resolved_sid:
@@ -397,33 +390,25 @@ def render_sponsor_public_profile(sponsor_id: str = "", author_name: str = "",cu
         if sponsor_posts.empty:
             st.info("This company hasn't published any posts yet.")
         else:
-            for _, p in sponsor_posts.iterrows():
+            for idx, p in enumerate(sponsor_posts.to_dict("records")):
                 with st.container(border=True):
                     st.caption(p.get("created_at", ""))
                     st.write(p.get("content", ""))
+
                     p_id = str(p.get("post_id", f"{resolved_name}_{p.get('created_at', '')}")).strip()
-                    if sponsor_posts.empty:
-                        st.info("This company hasn't published any posts yet.")
-                    else:
-                        for idx, p in sponsor_posts.iterrows():
-                            with st.container(border=True):
-                                st.caption(p.get("created_at", ""))
-                                st.write(p.get("content", ""))
+                    cheers_count = get_post_cheers(p_id)
 
-                                p_id = str(p.get("post_id", f"{resolved_name}_{p.get('created_at', '')}")).strip()
-                                cheers_count = get_post_cheers(p_id)
-
-                                btn_col, count_col = st.columns([1.2, 4])
-                                with btn_col:
-                                    if st.button("👏 Cheer", key=f"cheer_sp_prof_{resolved_sid}_{idx}_{p_id}"):
-                                        if current_user_id:
-                                            ok, _ = add_post_cheer(p_id, current_user_id)
-                                            if ok:
-                                                st.rerun()
-                                        else:
-                                            st.warning("Please log in to cheer.")
-                                with count_col:
-                                    st.caption(f"Cheers: {cheers_count}")
+                    btn_col, count_col = st.columns([1.2, 4])
+                    with btn_col:
+                        if st.button("👏 Cheer", key=f"cheer_sp_prof_{resolved_sid}_{idx}_{p_id}"):
+                            if current_user_id:
+                                ok, _ = add_post_cheer(p_id, current_user_id)
+                                if ok:
+                                    st.rerun()
+                            else:
+                                st.warning("Please log in to cheer.")
+                    with count_col:
+                        st.caption(f"Cheers: {cheers_count}")
 def home_page():
     ath, fac, comp = load_all()
     user = st.session_state["current_user"]
@@ -469,7 +454,7 @@ def home_page():
 
 
         st.subheader(f"Welcome, {user.full_name}")
-        tab_account, tab_feed, tab_spotlight = st.tabs(["Account", "Community Feed", "Spotlight"])
+        tab_account, tab_feed = st.tabs(["Account", "Community Feed"])
 
         with tab_account:
             st.markdown("### Company Account Details")
@@ -590,25 +575,19 @@ def home_page():
                                     st.rerun()
                         with prof_col:
                             if is_athlete_post:
-                                if st.button("👤 View Profile", key=f"view_prof_sponsor_{post.name}_{post_id_val}"):
+                                if st.button("View Profile", key=f"view_prof_sponsor_{post.name}_{post_id_val}"):
                                     st.session_state["viewing_athlete_id"] = str(post.get("athlete_id", "")).strip()
                                     st.session_state["viewing_athlete_name"] = str(post.get("author_name", "")).strip()
                                     st.rerun()
                             elif raw_role == "sponsor":
-                                if st.button("🏢 View Company", key=f"view_comp_sponsor_{post.name}_{post_id_val}"):
+                                if st.button("View Company", key=f"view_comp_sponsor_{post.name}_{post_id_val}"):
                                     st.session_state["viewing_sponsor_id"] = str(post.get("user_id", "")).strip()
                                     st.session_state["viewing_sponsor_name"] = str(post.get("author_name", "")).strip()
                                     st.rerun()
                         with count_col:
                             st.caption(f"Cheers: {cheers_count}")
 
-        with tab_spotlight:
-            st.subheader("Spotlight Athlete")
-            ammar = ath.loc[ath["athlete_id"] == "ATH_001"].iloc[0]
-            if athlete_card(ammar, score=94.5, tier="Strong Match", key_prefix="home_test"):
-                st.session_state["viewing_athlete_id"] = str(ammar["athlete_id"]).strip()
-                st.session_state["viewing_athlete_name"] = str(ammar["full_name"]).strip()
-                st.rerun()
+
     if user.role == "fan":
         if st.session_state.get("viewing_athlete_id") or st.session_state.get("viewing_athlete_name"):
             if st.button("← Back to Feed", key="back_to_fan_feed_from_profile"):
@@ -620,6 +599,7 @@ def home_page():
                 ath_df=ath,
                 athlete_id=st.session_state.get("viewing_athlete_id", ""),
                 author_name=st.session_state.get("viewing_athlete_name", ""),
+                current_user_id=user.user_id,
             )
             return
         if st.session_state.get("viewing_sponsor_id") or st.session_state.get("viewing_sponsor_name"):
@@ -631,6 +611,7 @@ def home_page():
             render_sponsor_public_profile(
                 sponsor_id=st.session_state.get("viewing_sponsor_id", ""),
                 author_name=st.session_state.get("viewing_sponsor_name", ""),
+                current_user_id=user.user_id,
             )
             return
 
@@ -765,7 +746,7 @@ def home_page():
                                 if ok:
                                     st.rerun()
                         with prof_col:
-                            if st.button("👤 View Profile", key=f"view_prof_{user.role}_{post.name}_{post_id_val}"):
+                            if st.button("View Profile", key=f"view_prof_{user.role}_{post.name}_{post_id_val}"):
                                 st.session_state["viewing_athlete_id"] = str(post.get("athlete_id", "")).strip()
                                 st.session_state["viewing_athlete_name"] = str(post.get("author_name", "")).strip()
                                 st.rerun()
@@ -782,6 +763,7 @@ def home_page():
                 ath_df=ath,
                 athlete_id=st.session_state.get("viewing_athlete_id", ""),
                 author_name=st.session_state.get("viewing_athlete_name", ""),
+                current_user_id=user.user_id,
             )
             return
         if st.session_state.get("viewing_sponsor_id") or st.session_state.get("viewing_sponsor_name"):
@@ -793,6 +775,7 @@ def home_page():
             render_sponsor_public_profile(
                 sponsor_id=st.session_state.get("viewing_sponsor_id", ""),
                 author_name=st.session_state.get("viewing_sponsor_name", ""),
+                current_user_id=user.user_id,
             )
             return
 
@@ -923,7 +906,7 @@ def home_page():
                                 if ok:
                                     st.rerun()
                         with prof_col:
-                            if st.button("👤 View Profile", key=f"view_prof_{user.role}_{post.name}_{post_id_val}"):
+                            if st.button("View Profile", key=f"view_prof_{user.role}_{post.name}_{post_id_val}"):
                                 st.session_state["viewing_athlete_id"] = str(post.get("athlete_id", "")).strip()
                                 st.session_state["viewing_athlete_name"] = str(post.get("author_name", "")).strip()
                                 st.rerun()
@@ -945,7 +928,7 @@ def home_page():
                     "Your full athletic profile is not completed yet. Fill in the details below and check the self-reported box to complete your account."
                 )
             else:
-                st.success("Your athletic profile is completed and marked as self-reported.")
+                st.caption("Your athletic profile is completed and marked as self-reported.")
 
             with st.form("complete_athlete_profile_form"):
                 c_d1, c_d2, c_d3 = st.columns(3)
@@ -1062,7 +1045,7 @@ def home_page():
                     value=False,
                 )
 
-                if st.form_submit_button("Complete & Save Profile"):
+                if st.form_submit_button("Complete & Save Profile",type="primary"):
                     ok, msg = complete_athlete_profile(
                         athlete_id=ath_id,
                         profile_data={
@@ -1083,7 +1066,7 @@ def home_page():
                         self_reported_confirmed=self_reported_box,
                     )
                     if ok:
-                        st.success(msg)
+                        st.session_state["athlete_profile_saved_msg"] = msg
                         st.rerun()
                     else:
                         st.error(msg)
@@ -1091,10 +1074,11 @@ def home_page():
 user = st.session_state["current_user"]
 
 page_registry = {
-    "home": st.Page(home_page, title="Home", icon="🏠", default=True),
-    "sponsor_matcher": st.Page("pages/2_Sponsor_Matcher.py", title="Sponsor Matcher", icon="🤝"),
-    "athlete_discovery": st.Page("pages/1_Athlete_Discovery.py", title="Athlete Discovery", icon="🏃"),
-    "underserved_heatmap": st.Page("pages/3_Underserved_Heatmap.py", title="Underserved Heatmap", icon="🗺️"),
+    "home": st.Page(home_page, title="Home", default=(user.role != "fan")),
+    "sponsor_matcher": st.Page("pages/2_Sponsor_Matcher.py", title="Sponsor Matcher"),
+    "athlete_discovery": st.Page("pages/1_Athlete_Discovery.py", title="Athlete Discovery"),
+    "underserved_heatmap": st.Page("pages/3_Underserved_Heatmap.py", title="Underserved Heatmap"),
+    "fan_arena": st.Page("pages/4_Fan_Arena.py", title="Fan Arena", default=(user.role == "fan")),
 }
 
 allowed_nav_pages = [
@@ -1107,7 +1091,7 @@ st.sidebar.header("Beyond the Podium")
 st.sidebar.write(f"**User:** {user.full_name}")
 st.sidebar.write(f"**Role:** {user.role.capitalize()}")
 
-if st.sidebar.button("Logout"):
+if st.sidebar.button("Log out"):
     st.session_state.pop("viewing_athlete_id", None)
     st.session_state.pop("viewing_athlete_name", None)
     st.session_state.pop("viewing_sponsor_id", None)
