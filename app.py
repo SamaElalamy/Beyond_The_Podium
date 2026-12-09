@@ -974,6 +974,9 @@ def home_page():
                         st.write(post["content"])
 
         with tab_feed:
+
+            render_champion_story_cards("assets/champion_cards")
+
             st.markdown("### Other Athletes' Posts")
             f1, f2 = st.columns(2)
             with f1:
@@ -1223,7 +1226,7 @@ def home_page():
                                         st.rerun()
                                     else:
                                         st.error(msg)
-    render_champion_story_cards("assets/champion_cards")
+
     st.divider()
 
 user = st.session_state["current_user"]
