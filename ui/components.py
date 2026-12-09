@@ -60,5 +60,6 @@ def athlete_card(row, score=None, tier=None, key_prefix="card"):
             "View Profile",
             key=f"{key_prefix}_view_{row['athlete_id']}",
             use_container_width=True,
+            type="primary"
         )
         return clicked

@@ -251,6 +251,7 @@ with tickets_tab:
                         key=f"btn_{match['id']}",
                         disabled=True,
                         use_container_width=True,
+                        type="primary"
                     )
                 else:
                     if st.button(
