@@ -14,7 +14,12 @@ apply_theme("Underserved Area Heatmap")
 ath, fac, comp=load_all()
 
 st.title("Underserved Areas & Infrastructure Gap")
-st.info("privacy (to be written)")
+st.info(
+    f"**Privacy-by-Design (Decision-Maker View):** All figures are strictly aggregated and anonymized. "
+    f"To prevent individual athlete re-identification, we enforce **K-Anonymity (k ≥ {K_MIN})** — "
+    f"any cell with fewer than {K_MIN} athletes is automatically masked as **`<{K_MIN}`** across charts, tables, and DaaS exports, "
+    f"with zero personal identifiers (names, IDs, or contacts) included."
+)
 
 filter_1,filter_2=st.columns(2)
 
@@ -80,5 +85,6 @@ st.download_button(
     data=csv_bytes,
     file_name=f"gap_report_{group_col}.csv",
     mime="text/csv",
+    type="primary"
 )
 
