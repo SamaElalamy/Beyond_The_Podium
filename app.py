@@ -931,6 +931,8 @@ def home_page():
                             st.caption(f"Cheers: {cheers_count}")
 
         with tab_complete:
+            if st.session_state.get("athlete_profile_saved_msg"):
+                st.success(st.session_state.pop("athlete_profile_saved_msg"))
             st.markdown("### Complete Athlete Profile")
 
             ath_id = str(getattr(user, "athlete_id", "") or "").strip()
